@@ -1,0 +1,2 @@
+# ignore files with extension `.pdf' in the '/Resources/' directory anywhere in the worktree
+**/Resources/*.pdf
